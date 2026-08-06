@@ -1,10 +1,10 @@
-# Gruvbox Dark Theme for Headlamp
+# Gruvbox Theme for Headlamp
 
-A [Gruvbox Dark](https://github.com/morhetz/gruvbox) theme for the
+A [Gruvbox](https://github.com/morhetz/gruvbox) theme for the
 [Headlamp](https://headlamp.dev) Kubernetes UI, ported from the color
 mappings in [gruvbox-contrib](https://github.com/morhetz/gruvbox-contrib).
 
-It registers two themes:
+It registers three themes:
 
 - **Gruvbox Dark** — the medium-contrast variant (`bg0` `#282828`), gruvbox's
   default contrast setting.
@@ -13,6 +13,10 @@ It registers two themes:
   It also sets explicit **xterm** colors for the pod logs viewer, the pod
   exec terminal and the node shell, using gruvbox's classic 16-color
   terminal palette.
+- **Gruvbox Light** — the light counterpart to plain "Gruvbox Dark"
+  (`bg0` `#fbf1c7`), using gruvbox's "faded" accent colors instead of
+  "bright" ones since those are tuned for contrast against a light
+  background.
 
 ```bash
 npm install
@@ -24,8 +28,8 @@ registered themes are in [src/themes.ts](src/themes.ts).
 
 ## Selecting a theme
 
-Go into Settings then General and pick "Gruvbox Dark" or "Gruvbox Dark Hard"
-from the theme dropdown.
+Go into Settings then General and pick "Gruvbox Dark", "Gruvbox Dark Hard",
+or "Gruvbox Light" from the theme dropdown.
 
 ## Overriding terminal (xterm) colors
 

@@ -15,7 +15,8 @@
  */
 
 import { registerAppTheme } from '@kinvolk/headlamp-plugin/lib';
-import { gruvboxDark, gruvboxDarkHard } from './themes';
+import { gruvboxDark, gruvboxDarkHard, gruvboxLight } from './themes';
 
 registerAppTheme(gruvboxDark);
 registerAppTheme(gruvboxDarkHard);
+registerAppTheme(gruvboxLight);

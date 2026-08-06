@@ -44,6 +44,11 @@ const gruvbox = {
   bg2: '#504945',
   bg3: '#665c54',
   bg4: '#7c6f64',
+  light0Hard: '#f9f5d7',
+  light0: '#fbf1c7',
+  dark1: '#3c3836', // alias of bg1, named for its role as light-theme text
+  dark2: '#504945', // alias of bg2
+  dark4: '#7c6f64', // alias of bg4
   gray: '#928374',
   fg1: '#ebdbb2',
   fg2: '#d5c4a1',
@@ -61,6 +66,13 @@ const gruvbox = {
   brightPurple: '#d3869b',
   brightAqua: '#8ec07c',
   brightOrange: '#fe8019',
+  fadedRed: '#9d0006',
+  fadedGreen: '#79740e',
+  fadedYellow: '#b57614',
+  fadedBlue: '#076678',
+  fadedPurple: '#8f3f71',
+  fadedAqua: '#427b58',
+  fadedOrange: '#af3a03',
 };
 
 // To see this theme, go into Settings then General and select
@@ -161,6 +173,43 @@ export const gruvboxDarkHard: AppTheme = {
       brightCyan: gruvbox.brightAqua,
       brightWhite: gruvbox.fg1,
     },
+  },
+  buttonTextTransform: 'none',
+  radius: 6,
+};
+
+// To see this theme, go into Settings then General and select
+// "Gruvbox Light" from the dropdown. This is the medium-contrast variant
+// (bg0 #fbf1c7), the light counterpart to plain "Gruvbox Dark". Like plain
+// "Gruvbox Dark", it does not set an explicit `terminal` xterm palette —
+// terminal colors derive from the surrounding MUI palette.
+export const gruvboxLight: AppTheme = {
+  name: 'Gruvbox Light',
+  base: 'light',
+  primary: gruvbox.fadedOrange,
+  secondary: gruvbox.fadedAqua,
+  text: {
+    primary: gruvbox.dark1,
+  },
+  link: {
+    color: gruvbox.fadedBlue,
+  },
+  background: {
+    default: gruvbox.light0,
+    surface: gruvbox.fg1,
+    muted: gruvbox.fg2,
+  },
+  sidebar: {
+    background: gruvbox.fg1,
+    color: gruvbox.dark2,
+    selectedBackground: gruvbox.fadedYellow,
+    selectedColor: gruvbox.light0Hard,
+    actionBackground: gruvbox.fadedOrange,
+  },
+  navbar: {
+    background: gruvbox.fg1,
+    color: gruvbox.dark1,
+    searchHint: gruvbox.dark4,
   },
   buttonTextTransform: 'none',
   radius: 6,
